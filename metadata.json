@@ -1,0 +1,11 @@
+{
+  "name": "Setu - AI Civic Action Agent",
+  "description": "An autonomous AI civic agent that logs community issues, drafts legal grievances, dispatches complaints, tracks response SLAs, and escalates automatically.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
